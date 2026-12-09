@@ -4486,6 +4486,176 @@ Author: xybp888
 Dev: xybp888
 Name: 电话助手iOS16-正式版(Roothide)
 
+Package: com.xybp888.callassist16.dopamine.roothide
+Version: 3.6.0
+Architecture: iphoneos-arm64e
+Maintainer: xybp888
+Depends: firmware (>= 16.0), preferenceloader, com.opa334.libsandy
+Filename: ./debs/com.xybp888.callassist16.dopamine.roothide_3.6.0_iphoneos-arm64e.deb
+Size: 3658652
+MD5sum: d57deecd121ea4596656680a0796c321
+SHA1: 63305dbcbd3391fca6e3597c578105a45d1ece62
+SHA256: 2f15537e5263bb6f477d60dd45d3d585cd1f48b2837f17cee6a2394f0cc5164d
+Section: Tweaks
+Priority: optional
+Description: 电话助手授权版本,通话录音,通话记录合并,T9双卡选卡拨号键盘,短信双卡选卡,来去电归属地,黑名单,骚扰拦截,状态栏图标替换,时间格式修改,常用小功能等强大插件
+Author: xybp888
+Dev: xybp888
+Name: 电话助手iOS16-正式版(Roothide)
+
+Package: com.xybp888.callassist16.dopamine.roothide
+Version: 3.6.1
+Architecture: iphoneos-arm64e
+Maintainer: xybp888
+Depends: firmware (>= 16.0), preferenceloader, com.opa334.libsandy
+Filename: ./debs/com.xybp888.callassist16.dopamine.roothide_3.6.1_iphoneos-arm64e.deb
+Size: 3642542
+MD5sum: 357e132fe17732a43522e5acf9f8019a
+SHA1: 5f4c49afd2cef9bd296dc1ae5b9ad57b95b74714
+SHA256: 8cbe873dacd49e5ce3e2c5d4be5d6ecb1149249c868bab1803f31a4e32dc016e
+Section: Tweaks
+Priority: optional
+Description: 电话助手授权版本,通话录音,通话记录合并,T9双卡选卡拨号键盘,短信双卡选卡,来去电归属地,黑名单,骚扰拦截,状态栏图标替换,时间格式修改,常用小功能等强大插件
+Author: xybp888
+Dev: xybp888
+Name: 电话助手iOS16-正式版(Roothide)
+
+Package: com.xybp888.callassist16.dopamine.roothide
+Version: 3.6.2
+Architecture: iphoneos-arm64e
+Maintainer: xybp888
+Depends: firmware (>= 16.0), preferenceloader, com.opa334.libsandy
+Filename: ./debs/com.xybp888.callassist16.dopamine.roothide_3.6.2_iphoneos-arm64e.deb
+Size: 3647202
+MD5sum: 7831131a9d8e3f01cbcaac59293eb441
+SHA1: c1f475f05db0711123a8dc76b6ec1454f62efd17
+SHA256: 9a54d3b85cbba49e54647c05c188e93479fe8ed5d1f05ba3e5824527a7b8f7bd
+Section: Tweaks
+Priority: optional
+Description: 电话助手授权版本,通话录音,通话记录合并,T9双卡选卡拨号键盘,短信双卡选卡,来去电归属地,黑名单,骚扰拦截,状态栏图标替换,时间格式修改,常用小功能等强大插件
+Author: xybp888
+Dev: xybp888
+Name: 电话助手iOS16-正式版(Roothide)
+
+Package: com.xybp888.callassist16.dopamine.roothide
+Version: 3.6.3
+Architecture: iphoneos-arm64e
+Maintainer: xybp888
+Depends: firmware (>= 16.0), preferenceloader, com.opa334.libsandy
+Filename: ./debs/com.xybp888.callassist16.dopamine.roothide_3.6.3_iphoneos-arm64e.deb
+Size: 3639616
+MD5sum: 5db1197d33b8c25d3d51d7b3e613ec04
+SHA1: bff2f785cd683fcd520abae389d6ccab258aa67a
+SHA256: 224715c16a5d237fd333b0b5582fafc1efa2e038d1fb0ba2490cccc3822cf41d
+Section: Tweaks
+Priority: optional
+Description: 电话助手授权版本,通话录音,通话记录合并,T9双卡选卡拨号键盘,短信双卡选卡,来去电归属地,黑名单,骚扰拦截,状态栏图标替换,时间格式修改,常用小功能等强大插件
+Author: xybp888
+Dev: xybp888
+Name: 电话助手iOS16-正式版(Roothide)
+
+Package: com.xybp888.callassist16.dopamine.roothide
+Version: 3.6.4
+Architecture: iphoneos-arm64e
+Maintainer: xybp888
+Depends: firmware (>= 16.0), preferenceloader, com.opa334.libsandy
+Filename: ./debs/com.xybp888.callassist16.dopamine.roothide_3.6.4_iphoneos-arm64e.deb
+Size: 3743732
+MD5sum: 71f217852dd5e6d8b4631ca513fb64ae
+SHA1: c11042ceacc097d406ebd2f2034dc80bce696159
+SHA256: f36a76b74a6d9ff02bd9703eaeac8ce32c8ce0e82926e3c29ae208d3074ae4cc
+Section: Tweaks
+Priority: optional
+Description: 电话助手授权版本,通话录音,通话记录合并,T9双卡选卡拨号键盘,短信双卡选卡,来去电归属地,黑名单,骚扰拦截,状态栏图标替换,时间格式修改,常用小功能等强大插件
+Author: xybp888
+Dev: xybp888
+Name: 电话助手iOS16-正式版(Roothide)
+
+Package: com.xybp888.callassist16.dopamine.roothide
+Version: 3.6.5
+Architecture: iphoneos-arm64e
+Maintainer: xybp888
+Depends: firmware (>= 16.0), preferenceloader, com.opa334.libsandy
+Filename: ./debs/com.xybp888.callassist16.dopamine.roothide_3.6.5_iphoneos-arm64e.deb
+Size: 3681030
+MD5sum: 48f23c73ae38a91b6fd5eaacf7bfe4b3
+SHA1: 12ccd1b984be3c888557be10279434a1da59e5b4
+SHA256: 9a9427b702c19e243d4c9b902f106c85cd35b9f5dd0fe954c32a53456fe7a928
+Section: Tweaks
+Priority: optional
+Description: 电话助手授权版本,通话录音,通话记录合并,T9双卡选卡拨号键盘,短信双卡选卡,来去电归属地,黑名单,骚扰拦截,状态栏图标替换,时间格式修改,常用小功能等强大插件
+Author: xybp888
+Dev: xybp888
+Name: 电话助手iOS16-正式版(Roothide)
+
+Package: com.xybp888.callassist16.dopamine.roothide
+Version: 3.6.7
+Architecture: iphoneos-arm64e
+Maintainer: xybp888
+Depends: firmware (>= 16.0), preferenceloader, com.opa334.libsandy
+Filename: ./debs/com.xybp888.callassist16.dopamine.roothide_3.6.7_iphoneos-arm64e.deb
+Size: 3698774
+MD5sum: 44788f30f2935900c1abfe355af33328
+SHA1: 384737f88eabcb7fea706eede649fc8dddd4dae4
+SHA256: 07c4b2fec05583e8d46da4e47c8c0b9cc6f4a90642e4095adaa0d74e2c4c151e
+Section: Tweaks
+Priority: optional
+Description: 电话助手授权版本,通话录音,通话记录合并,T9双卡选卡拨号键盘,短信双卡选卡,来去电归属地,黑名单,骚扰拦截,状态栏图标替换,时间格式修改,常用小功能等强大插件
+Author: xybp888
+Dev: xybp888
+Name: 电话助手iOS16-正式版(Roothide)
+
+Package: com.xybp888.callassist16.dopamine.roothide
+Version: 3.6.8
+Architecture: iphoneos-arm64e
+Maintainer: xybp888
+Depends: firmware (>= 16.0), preferenceloader, com.opa334.libsandy
+Filename: ./debs/com.xybp888.callassist16.dopamine.roothide_3.6.8_iphoneos-arm64e.deb
+Size: 3707388
+MD5sum: ec3e14e44aa3176ee7daadd2a5912eb4
+SHA1: 86258878022ac799a443bc7c3f25c0589bc51885
+SHA256: 68fddb1bc0aa2db001d390a4bfa62c3f9317b6531d8804981c63fe3728a58487
+Section: Tweaks
+Priority: optional
+Description: 电话助手授权版本,通话录音,通话记录合并,T9双卡选卡拨号键盘,短信双卡选卡,来去电归属地,黑名单,骚扰拦截,状态栏图标替换,时间格式修改,常用小功能等强大插件
+Author: xybp888
+Dev: xybp888
+Name: 电话助手iOS16-正式版(Roothide)
+
+Package: com.xybp888.callassist16.dopamine.roothide
+Version: 3.6.9
+Architecture: iphoneos-arm64e
+Maintainer: xybp888
+Depends: firmware (>= 16.0), preferenceloader, com.opa334.libsandy
+Filename: ./debs/com.xybp888.callassist16.dopamine.roothide_3.6.9_iphoneos-arm64e.deb
+Size: 3693016
+MD5sum: 82d59bbc052d0b394af5f8aa156bad12
+SHA1: bf39ec62d19a8ed2f2c4cefd6b61ab40c45a8986
+SHA256: 17eda31997cb878b6dcdf03235b63df3cca183576ce0a318ee71014e38b1fc25
+Section: Tweaks
+Priority: optional
+Description: 电话助手授权版本,通话录音,通话记录合并,T9双卡选卡拨号键盘,短信双卡选卡,来去电归属地,黑名单,骚扰拦截,状态栏图标替换,时间格式修改,常用小功能等强大插件
+Author: xybp888
+Dev: xybp888
+Name: 电话助手iOS16-正式版(Roothide)
+
+Package: com.xybp888.callassist16.dopamine.roothide
+Version: 3.7.0
+Architecture: iphoneos-arm64e
+Maintainer: xybp888
+Depends: firmware (>= 16.0), preferenceloader, com.opa334.libsandy
+Filename: ./debs/com.xybp888.callassist16.dopamine.roothide_3.7.0_iphoneos-arm64e.deb
+Size: 3703108
+MD5sum: 1b6aacd31cbe05d2724962a99ba506c6
+SHA1: 244d5dcfb89a241b6c284b92aa4a5103fc06a438
+SHA256: c7a85a5e3f10fe60bf4b931a13ddfbf297762cc5a54709376f979c7a19ce97e5
+Section: Tweaks
+Priority: optional
+Description: 电话助手授权版本,通话录音,通话记录合并,T9双卡选卡拨号键盘,短信双卡选卡,来去电归属地,黑名单,骚扰拦截,状态栏图标替换,时间格式修改,常用小功能等强大插件
+Author: xybp888
+Dev: xybp888
+Name: 电话助手iOS16-正式版(Roothide)
+
 Package: com.xybp888.noapplemobilerepair
 Version: 0.0.1-104
 Architecture: iphoneos-arm64e
