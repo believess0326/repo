@@ -1333,6 +1333,23 @@ Description: 伪装成合适的iOS版本，并获取需高iOS版本的应用。
 Author: Mineek
 Name: AppStoreTroller(RootHide)
 
+Package: com.dao.appsyncunified
+Version: 116.0
+Architecture: iphoneos-arm64e
+Maintainer: Karen/あけみ <karen@akemi.ai>
+Installed-Size: 508
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5100), firmware (<= 18.2)
+Conflicts: ai.akemi.appsyncunified
+Filename: ./debs/com.dao.appsyncunified_116.0_iphoneos-arm64e.deb
+Size: 30542
+MD5sum: 9a43d27be11b42735759a1665e516545
+SHA1: 8d93cc37b3df7dfc299275a0a93ee1c292f5b466
+SHA256: f0148bba5280576b49e5b79ec2d6cc2cc8cb679564ef92136b737ca00a5d4a2d
+Section: 嗨-系统
+Description: AppSync Unified 是一款插件，允许用户在其 iOS 设备上自由安装临时签名、伪签名、未签名或过期的 IPA 应用包。
+Author: Karen/あけみ, Linus Yang <karen@akemi.ai>
+Name: AppSyncUnified(RootHide)
+
 Package: com.dao.carbridge13
 Version: 2.0.14
 Architecture: iphoneos-arm64e
@@ -1399,6 +1416,45 @@ Size: 104198
 MD5sum: ca70dab0aeb23cd3847444a627b14a2e
 SHA1: 9c90e169091510c91dff9c6bdd370cb5a363c45a
 SHA256: a430d32cbddcad8e0c3a55f4dd4af425207cc78c8c913c3b9fdbce592cff95e7
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Author: be-huge & doimty
+Name: insulation
+
+Package: com.doimty.insulation
+Version: 0.1.43.6
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 916
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Filename: ./debs/com.doimty.insulation_0.1.43.6_iphoneos-arm64e.deb
+Size: 104898
+MD5sum: 7ee992db5a14c5c8dcaa0c28e4578ce1
+SHA1: ad02828231f924ee5120a516347e4e277023d80e
+SHA256: 8f58ae91259974f1ee0ca1e7d6bfcc1972e362269fce822818c8c38f5abe029e
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Author: be-huge & doimty
+Name: insulation
+
+Package: com.doimty.insulation
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 968
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Recommends: com.opa334.ccsupport
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Filename: ./debs/com.doimty.insulation_1.0.0_iphoneos-arm64e.deb
+Size: 116666
+MD5sum: 0a602d4265eaef0cddf67921c580a68c
+SHA1: 7d945eea2d6c561f7895f096fd147ea91b2328e0
+SHA256: da68a3a4604a185aeb7159e68e8d75387a435186f70f0257c16d1fd8df9b4041
 Section: Tweaks
 Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
 Author: be-huge & doimty
@@ -5364,6 +5420,70 @@ Author: xybp888
 Depiction: https://apt.htv123.com/view/999
 Name: 灵动通知iOS16-正式版(RootHide)
 Sileodepiction: https://apt.htv123.com/sileo/999
+
+Package: dev.px86.encore-lite
+Version: 0.4.14
+Architecture: iphoneos-arm64e
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 17185
+Depends: firmware (>= 16.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: ./debs/dev.px86.encore-lite_0.4.14_iphoneos-arm64e.deb
+Size: 2875572
+MD5sum: c60f30d10fc1e75c3617712593790c02
+SHA1: 392e62332c3ba3495ea284e03a9f9c5de2e6cb87
+SHA256: 25afc191f5e2bfe3e628ec8eed9b036b6e9e8aea9b7d9ff5c7747c70f66d36a3
+Section: Tweaks
+Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.5.7
+Architecture: iphoneos-arm64e
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 44034
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: ./debs/dev.px86.encore-lite_0.5.7_iphoneos-arm64e.deb
+Size: 4995888
+MD5sum: e242c3f76479a86a3cdb7cf003525d85
+SHA1: 78b1d3276230d84f2bac6404e89d345c83274e30
+SHA256: caa31efbfde26841c1701b7c600744af60d6cad93542374a80fc933e499d4816
+Section: Tweaks
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.6.5
+Architecture: iphoneos-arm64e
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 76294
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: ./debs/dev.px86.encore-lite_0.6.5_iphoneos-arm64e.deb
+Size: 9913496
+MD5sum: b5703e92e00a3f55bbeb188f82974f85
+SHA1: 9b6e9a22fc82d87777c8039c97982e79ca790104
+SHA256: a2390f23c4713cbd62238b337966de29dc70cc24e8853cb60b60c7fd1ee89ac8
+Section: Tweaks
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
 
 Package: dylv.liquidass
 Version: 0.1.1b
