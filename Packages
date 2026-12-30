@@ -57,6 +57,25 @@ Icon: https://chinesebuilding.club/pic/cydia.png
 Name: Atria桌面图标自定义
 Sponsor: 搬运工
 
+Package: byg.iosios.net.carbridge15-rootless
+Version: 2.1.1
+Architecture: iphoneos-arm64e
+Maintainer: 搬运工
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), preferenceloader, com.opa334.altlist (>= 1.0.10)
+Conflicts: com.leftyfl1p.carplay, com.eason.carplay, com.eason.carplay.ios11, com.cortex.carplayenable
+Filename: ./debs/byg.iosios.net.carbridge15-rootless_2.1.1_iphoneos-arm64e.deb
+Size: 1456940
+MD5sum: 92ab864775c84aa36f4efc4990f8333c
+SHA1: 4b460fe6bec931799a09fd72eb6f949d9e6a9d02
+SHA256: 88715f8f31c81ead9835ca35fdc5ec13f7764933e60a0a917455591e4fdf0c15
+Section: 系统增强
+Description: Open any app in CarPlay!此版为破解版，让不支持互联的软件显示在车机上！仅供群友尝鮮，正版9.9美元，好像是有点贵，但是有能力的请支持正版！使用中有问题可以加群反馈，等待更新，也可直接入手正版哈，搬运工源只为免费搬运！隐根能不能用我不知道！
+Author: leftyfl1p
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: CarBridge汽车互联(Carplay)
+Sponsor: 搬运工
+
 Package: byg.iosios.net.onesettings
 Version: 2.2.1
 Architecture: iphoneos-arm64e
@@ -237,6 +256,72 @@ Name: Hello 120Hz
 Sileodepiction: https://rootless.002599.xyz/web/cn.zqbb.fix120hz
 
 Package: cn.zqbb.fix120hz
+Version: 3.3.3-10
+Architecture: iphoneos-arm64e
+Maintainer: zqbb
+Installed-Size: 5996
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.altlist
+Conflicts: cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Filename: ./debs/cn.zqbb.fix120hz_3.3.3-10_iphoneos-arm64e.deb
+Size: 1707938
+MD5sum: 22fd3f63b51ab30deffc5f0859ee7b71
+SHA1: 0b7eea135dd1a69600e2e641f55787031043d44a
+SHA256: f9e686b7e504ae37dcc4ba31fc822c23364e55411923c554b328aa1bb7965e43
+Section: zqbb Tweaks
+Description:
+ - Unlock dynamic refresh rate from 80hz to 120hz
+ - .
+ - 解锁动态刷新率80hz到120hz.
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.fix120hz
+Name: Hello 120Hz
+Sileodepiction: https://rootless.002599.xyz/web/cn.zqbb.fix120hz
+
+Package: cn.zqbb.fix120hz
+Version: 3.3.3-11
+Architecture: iphoneos-arm64e
+Maintainer: zqbb
+Installed-Size: 5932
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.altlist
+Conflicts: cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Filename: ./debs/cn.zqbb.fix120hz_3.3.3-11_iphoneos-arm64e.deb
+Size: 1706282
+MD5sum: efeddc35312d41e48b6546353c3a3a7d
+SHA1: bfc5e8a94164f4e3d334478a996f1322b7ea3c12
+SHA256: d4e4e797df4ba85ce718d4614894a8408410343dbb4ec3400cb3e6d442091d91
+Section: zqbb Tweaks
+Description:
+ - Unlock dynamic refresh rate from 80hz to 120hz
+ - .
+ - 解锁动态刷新率80hz到120hz.
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.fix120hz
+Name: Hello 120Hz
+Sileodepiction: https://rootless.002599.xyz/web/cn.zqbb.fix120hz
+
+Package: cn.zqbb.fix120hz
+Version: 3.3.3-12
+Architecture: iphoneos-arm64e
+Maintainer: zqbb
+Installed-Size: 5948
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.altlist
+Conflicts: cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Filename: ./debs/cn.zqbb.fix120hz_3.3.3-12_iphoneos-arm64e.deb
+Size: 1713308
+MD5sum: a8bdaae54566954a0f43c7fc00cbc316
+SHA1: 24bc0c6b2f685d918216bcd3a5ccd24a7cb2033d
+SHA256: 57ed678a952eaaa65cac462ff48d1c88857cd6e74951380add62f432b6f2ffe0
+Section: zqbb Tweaks
+Description:
+ - Unlock dynamic refresh rate from 80hz to 120hz
+ - .
+ - 解锁动态刷新率80hz到120hz.
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.fix120hz
+Name: Hello 120Hz
+Sileodepiction: https://rootless.002599.xyz/web/cn.zqbb.fix120hz
+
+Package: cn.zqbb.fix120hz
 Version: 3.3.3-3
 Architecture: iphoneos-arm64e
 Maintainer: zqbb
@@ -301,6 +386,45 @@ Author: zqbb
 Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.fix120hz
 Name: Hello 120Hz
 Sileodepiction: https://rootless.002599.xyz/web/cn.zqbb.fix120hz
+
+Package: cn.zqbb.fix120hz
+Version: 3.3.3-8
+Architecture: iphoneos-arm64e
+Maintainer: zqbb
+Installed-Size: 9164
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.altlist
+Conflicts: cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Filename: ./debs/cn.zqbb.fix120hz_3.3.3-8_iphoneos-arm64e.deb
+Size: 2596736
+MD5sum: b07dadfe88e4d4da08068894573e698d
+SHA1: 8417044682d257fd2b40702fce541052bf0e0a9e
+SHA256: ce9b7668632998619ff299a115242fae9087831095b12451349b5e7b325f33f3
+Section: zqbb Tweaks
+Description:
+ - Unlock dynamic refresh rate from 80hz to 120hz
+ - .
+ - 解锁动态刷新率80hz到120hz.
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.fix120hz
+Name: Hello 120Hz
+Sileodepiction: https://rootless.002599.xyz/web/cn.zqbb.fix120hz
+
+Package: cn.zqbb.hello.gitfari
+Version: 1.1.6
+Architecture: iphoneos-arm64e
+Maintainer: zqbb
+Installed-Size: 368
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 16.0)
+Filename: ./debs/cn.zqbb.hello.gitfari_1.1.6_iphoneos-arm64e.deb
+Size: 43684
+MD5sum: cc53a101aa62a034d6a06d69deb5ef7c
+SHA1: 5108f641cb655e85a5388e3906797ad29faf93e7
+SHA256: 23fbfad1e8b668f443431cb20c01822ed1678d28033ba2ba9cbaabff32034fb6
+Section: Tweaks
+Description: 修复旧版 Safari 打开 GitHub 仓库时内容加载不全、提交时间缺失和菜单无响应的问题。
+Author: zqbb
+Name: Hello GitFari
+Sileodepiction: https://apt.002599.xyz/web/cn.zqbb.hello.gitfari
 
 Package: cn.zqbb.hello.memorystatus
 Version: 3.3.2-1
@@ -673,6 +797,78 @@ Size: 3232364
 MD5sum: 5d7882f6d37e0bd95e161ca1f53ea745
 SHA1: 3f1391140f9e8ed3c652ded517ab7fcda845db9f
 SHA256: fe595b125876a0317063422789f65dac8e9dade16b170e6483ae224542ff6c9d
+Section: zqbb Tweaks
+Description: Set memorystatus to avoid being killed by the system
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
+Name: Hello Memory Status
+Sileodepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.memorystatus
+
+Package: cn.zqbb.hello.memorystatus
+Version: 3.9.0-13
+Architecture: iphoneos-arm64e
+Maintainer: zqbb
+Installed-Size: 22292
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl, com.opa334.libsandy
+Filename: ./debs/cn.zqbb.hello.memorystatus_3.9.0-13_iphoneos-arm64e.deb
+Size: 6132628
+MD5sum: d96947779cceb2a0c3cbcd79c56c6ecc
+SHA1: 8be26666ae0d894b2f29cdd81a5cbf0426acf9e6
+SHA256: 1a893b6475cf0ec12acfec9ec3f55faf3d24cd904a383a31d9fcf83ac197ebd4
+Section: zqbb Tweaks
+Description: Set memorystatus to avoid being killed by the system
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
+Name: Hello Memory Status
+Sileodepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.memorystatus
+
+Package: cn.zqbb.hello.memorystatus
+Version: 3.9.0-15
+Architecture: iphoneos-arm64e
+Maintainer: zqbb
+Installed-Size: 22292
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl, com.opa334.libsandy
+Filename: ./debs/cn.zqbb.hello.memorystatus_3.9.0-15_iphoneos-arm64e.deb
+Size: 6104324
+MD5sum: 6ea6ae1e5b6b5f739c1f5beab2eb4459
+SHA1: f247030b930005a4daebca1b51d9ff9311caf301
+SHA256: de786c6ee22436e8cb9aee0d936b0381b04acb21acd68ad08426f0a6eb027fe4
+Section: zqbb Tweaks
+Description: Set memorystatus to avoid being killed by the system
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
+Name: Hello Memory Status
+Sileodepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.memorystatus
+
+Package: cn.zqbb.hello.memorystatus
+Version: 3.9.0-16
+Architecture: iphoneos-arm64e
+Maintainer: zqbb
+Installed-Size: 22564
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl, com.opa334.libsandy
+Filename: ./debs/cn.zqbb.hello.memorystatus_3.9.0-16_iphoneos-arm64e.deb
+Size: 6160696
+MD5sum: 51120af923f2151bb2322df12221f409
+SHA1: d17aad986cc5e2636c54d58aa2857eef7e64fec1
+SHA256: f5bfd26b71edee6c9b59fee0103f3d26a1c0b3e1e97e2905a92c7fa355e2496e
+Section: zqbb Tweaks
+Description: Set memorystatus to avoid being killed by the system
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
+Name: Hello Memory Status
+Sileodepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.memorystatus
+
+Package: cn.zqbb.hello.memorystatus
+Version: 3.9.0-17
+Architecture: iphoneos-arm64e
+Maintainer: zqbb
+Installed-Size: 22644
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl, com.opa334.libsandy
+Filename: ./debs/cn.zqbb.hello.memorystatus_3.9.0-17_iphoneos-arm64e.deb
+Size: 6130920
+MD5sum: 21312692bd0b70cb1bd715fbb83f4f49
+SHA1: 61aaf17b668c79c1432efd5f0a18c9b7914bf975
+SHA256: cc432b2ed4c6f069493e6f93248d6dc7e9ecd7c25535268cadc5ad5294450719
 Section: zqbb Tweaks
 Description: Set memorystatus to avoid being killed by the system
 Author: zqbb
